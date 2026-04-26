@@ -23,7 +23,7 @@ uid=1337(hax0nn) gid=1337(operators) groups=1337(operators),27(sudo)
 
 ~ $ ls /usr/local/bin/
 python    bash    ghidra    metasploit    bloodhound
-nmap    burp        wireshark    
+nmap    burp    wireshark    
 
 ~ $ finger hax0nn
 login    : hax0nn
